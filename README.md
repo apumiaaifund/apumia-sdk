@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-sdk)](https://m8ven.ai/mcp/apumiaaifund/apumia-sdk?s=readme)
+
 <p align="center">
   <img src="docs/logo.png" alt="apum-sdk-demo" width="200"/>
 </p>
